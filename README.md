@@ -4,21 +4,21 @@ An interactive Julia + Dash app to explore a minerals dataset, compute nearest n
 
 ## Features
 
-   Browse and filter a minerals table (sortable/searchable).
+   - Browse and filter a minerals table (sortable/searchable).
 
-   Similarity search with four metrics:
+   - Similarity search with four metrics:
 
-   Ruzicka (Weighted Jaccard) : robust for non-negative/compositional data.
+   - Ruzicka (Weighted Jaccard) : robust for non-negative/compositional data.
 
-   Cosine Similarity : angle-based, scale-invariant.
+   - Cosine Similarity : angle-based, scale-invariant.
 
-   Manhattan (L1) Distance : sum of absolute differences.
+   - Manhattan (L1) Distance : sum of absolute differences.
 
-   Euclidean (L2) Distance : straight-line distance.
+   - Euclidean (L2) Distance : straight-line distance.
 
-   Radar chart to compare property profiles.
+   - Radar chart to compare property profiles.
 
-   Comparison table with scores/distances and key attributes.
+   - Comparison table with scores/distances and key attributes.
 
 ## Dataset
 
@@ -39,4 +39,4 @@ This project uses a comprehensive mineral dataset, which is available on Kaggle.
 ```julia App.jl```
 
 
-Open: http://localhost:8050
+Open your web browser and navigate to http://localhost:8050 to access the dashboard.
